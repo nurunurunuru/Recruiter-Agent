@@ -1,12 +1,7 @@
-import { PortalInterviewClient } from "@/src/components/portal/PortalInterviewClient";
+import { redirect } from "next/navigation";
 
-export const dynamic = "force-dynamic";
-
-export default async function PortalInterviewPage({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
-  const { id } = await params;
-  return <PortalInterviewClient candidateId={id} />;
+// OLD PAGE (candidates no longer take the interview in their account).
+// Kept only so that an old copy of this file is overwritten. You can safely delete this folder.
+export default function OldInterviewPage() {
+  redirect("/portal/applications");
 }
