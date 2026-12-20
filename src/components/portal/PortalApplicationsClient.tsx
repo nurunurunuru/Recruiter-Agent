@@ -1,10 +1,10 @@
 "use client";
-import Link from "next/link";
 
 import { useQuery } from "@tanstack/react-query";
 import { useTRPC } from "@/src/trpc/client";
 import { Card, CardContent } from "@/src/components/ui/card";
 import { Badge } from "@/src/components/ui/badge";
+import Link from "next/link";
 import { timeAgo, formatDateTime } from "@/src/lib/utils";
 
 const STATUS_LABELS: Record<string, string> = {
